@@ -20,9 +20,9 @@ against 37 correct ones. The complete tool, which aligns the two page sequences
 with Needleman-Wunsch, gets all 120.
 
 **That 120 needed the benchmark fixed as much as the tool.** The first mutated run
-had 1220 false text changes: the mutator deleted a different footer word on each
-page, so the footer stopped repeating and was compared as slide text. Later the
-last failures were questions without an answer: if slides 10 and 11 are identical,
+had 1220 false text changes, because the mutator deleted a different footer word on
+each page and the footer stopped repeating. Later the last failures were questions
+without an answer: if slides 10 and 11 are identical,
 which one was deleted? We stopped the mutator from asking them; with them left in,
 the tool gets 114 of 120 and the naive method 0. The best case came from a deck
 written and edited without access to the tool. The tool disagreed with its answer
@@ -53,17 +53,17 @@ when the text changed on more than half of the matched pages.
 **Real re-uploads exist, in git.** For most of the project we believed there were
 no real old/new pairs to test on. Then we noticed that course repositories which
 commit their slide PDFs keep every re-upload, with the professor's commit message
-describing the change. On eight revisions from one public course the tool agrees with
-the message in six: for "add missing minus sign on pg 9" it says `"0.41" -> "−0.41"`
-on the page printed "Page 9". Twice it showed that the commit did far more than its
-message admits. One pair fails in a way our own samples could not have shown: the
-notes were rebuilt by LaTeX with another font encoding, the pages look the same,
-but "Differences" now extracts as "Di↵erences" and `∀⟨x, y⟩∈D` as `8 hx, yi 2 D`.
-The tool lists 78 differences for a one-word fix (`docs/real-pairs.md`).
+describing the change. On 15 revisions from three courses the tool agrees with the
+message in 13: for "add missing minus sign on pg 9" it says `"0.41" -> "−0.41"`
+on the page printed "Page 9", for "fix hw10", `"decoder" -> "encoder"`. Three times
+it showed that the commit did far more than its message admits. One pair fails in
+a way our own samples could not have shown: the notes were rebuilt by LaTeX with
+another font encoding, the pages look the same, but "Differences" now extracts as
+"Di↵erences". The tool lists 78 differences for a one-word fix (`docs/real-pairs.md`).
 
 ## What the numbers do not show
 
 Five of our six own documents were used to adjust the tool; only the last, a
 36-page deck with 11 real edits, was run once on frozen code (all 11 found). The
-eight real pairs come from a single course. When one of two slides with identical
+15 real pairs come from three courses published by two GitHub accounts. When one of two slides with identical
 text disappears, the report says it could be either.

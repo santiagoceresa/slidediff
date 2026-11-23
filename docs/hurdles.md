@@ -229,10 +229,10 @@ The counts in the two sections above are history; current ones are in
 
 - We had assumed no real old/new lecture PDFs could be had. They can: course
   repositories on GitHub that commit their slide PDFs keep every re-upload, with the
-  professor's commit message as a description of the change. Eight such pairs from
-  one course are in `docs/real-pairs.md`. Six match the commit message (for "add
+  professor's commit message as a description of the change. Fifteen such pairs from
+  three courses are in `docs/real-pairs.md`. Thirteen agree with the commit message (for "add
   missing minus sign on pg 9" slidediff says page 11, printed "Page 9":
-  "0.41" -> "−0.41"), one is unclear, one fails.
+  "0.41" -> "−0.41"), one changed only the footer, one fails.
 - The failure is new: two LaTeX builds of the same notes with different font
   encodings. "Differences" extracts as "Di↵erences" and `∀⟨x, y⟩∈D` as
   `8 hx, yi 2 D` in the newer file, so 78 differences are listed for a one-word fix.
