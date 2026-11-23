@@ -50,3 +50,19 @@ is lost among them. The pixel check does not rescue this: on those pages 1 to 12
 changes 4 pixels in our sample). Telling "same glyphs, different encoding" from
 "different glyphs" would need the shapes of the characters, in other words OCR,
 which is out of scope.
+
+### A fix we tried for (g) and rejected
+
+Idea: a page whose extracted text differs but whose picture does not is "the same
+page, stored differently", so do not report it as a text change. Measured before
+writing it:
+
+- On pair g, 13 of the 16 pages with differing text do look the same, but pages 3, 7
+  and 8 also look different by 9 to 12 pixels although only the encoding changed
+  there, so the noise would not go away.
+- On our held-out finance deck, pages 1 and 32 have real edits (a date, "3.0" ->
+  "3.1" in a table) that change fewer pixels than the threshold. The rule would have
+  called two real corrections "probably just the encoding".
+
+A rule that hides real edits to tidy up one kind of noise is a bad trade, so the
+tool keeps reporting what the extracted text says.
