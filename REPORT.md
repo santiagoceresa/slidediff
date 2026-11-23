@@ -53,13 +53,23 @@ deck that single diff is worse, because a moved slide counts as deleted in one
 place and inserted in another. So the report switches to the whole-text view only
 when the text changed on more than half of the matched pages.
 
+**Real re-uploads exist, in git.** For most of the project we believed there were
+no real old/new pairs to test on. Then we noticed that course repositories which
+commit their slide PDFs keep every re-upload, with the professor's commit message
+as the answer key. On eight revisions from one public course the tool agrees with
+the message in six: for "add missing minus sign on pg 9" it says `"0.41" -> "−0.41"`
+on the page printed "Page 9". Twice it showed that the commit did far more than its
+message admits. One pair fails in a way our own samples could not have shown: the
+notes were rebuilt by LaTeX with another font encoding, the pages look the same,
+but "Differences" now extracts as "Di↵erences" and `∀⟨x, y⟩∈D` as `8 hx, yi 2 D`.
+The tool lists 78 differences for a one-word fix (`docs/real-pairs.md`).
+
 ## What the numbers do not show
 
-We had no real pairs of re-uploaded slides; every document here was written for the
-test. Five of the six were used to adjust the tool. Only the last, a 36-page
-operating-systems deck with 11 real edits, was run once on frozen code, and all 11
-came out as expected. One deck is not much. When one of two slides with identical
-text disappears, the report says it could be either. We also dropped two planned
+Five of our six own documents were used to adjust the tool; only the last, a
+36-page deck with 11 real edits, was run once on frozen code (all 11 found). The
+eight real pairs come from a single course. When one of two slides with identical
+text disappears, the report says it could be either. We dropped two planned
 features at the plan review, merging animation steps and a "cosmetic or
 substantive" verdict: a capital letter is cosmetic in a sentence but not in `x`
 versus `X`.

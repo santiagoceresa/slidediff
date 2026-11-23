@@ -38,6 +38,7 @@ Open `report.html` in a browser. Ready-made reports for the samples are in `exam
     tools/reflow_poc.py     experiment: page-by-page diff vs one diff over the whole document
     docs/hurdles.md         log of what went wrong while building, with the real values
     docs/evaluation-output.txt   last output of tools/evaluate.py
+    docs/real-pairs.md      results on eight real revisions from a public course repository
 
 ## Check it
 
@@ -57,5 +58,5 @@ Open `report.html` in a browser. Ready-made reports for the samples are in `exam
   The report adds a note saying it could be either.
 - Numbered titles in the top 12% of most pages ("Exercise 1", "Exercise 2", ...) are
   treated as a header. A changed title is still reported, as a header change.
-- A re-export that draws unchanged pages with slightly different pixels would make
-  every page "look different". It did not happen with our Typst and Chrome samples.
+- A PDF rebuilt with a different font encoding extracts the same visible text as
+  different characters, and is reported as changed all over (`docs/real-pairs.md`, pair g).

@@ -224,3 +224,22 @@ The counts in the two sections above are history; current ones are in
 - Numbered titles on every page ("Exercise 1" ...) stay classified as header. A test
   (`test_numbered_titles_on_every_page_count_as_header_but_are_still_compared`)
   pins down that a changed title is still reported, as a header change.
+
+## Real pairs, at last
+
+- We had assumed no real old/new lecture PDFs could be had. They can: course
+  repositories on GitHub that commit their slide PDFs keep every re-upload, with the
+  professor's commit message as a description of the change. Eight such pairs from
+  one course are in `docs/real-pairs.md`. Six match the commit message (for "add
+  missing minus sign on pg 9" slidediff says page 11, printed "Page 9":
+  "0.41" -> "−0.41"), one is unclear, one fails.
+- The failure is new: two LaTeX builds of the same notes with different font
+  encodings. "Differences" extracts as "Di↵erences" and `∀⟨x, y⟩∈D` as
+  `8 hx, yi 2 D` in the newer file, so 78 differences are listed for a one-word fix.
+  None of our own samples could have shown this, because we built each pair with one
+  tool on one machine.
+- Two of the eight commits changed far more than their message says (8 pages added
+  at the front for "upd ci definition on pg 43"; all footnote references rewritten
+  for "fix date typo in header").
+- One zsh trap while fetching them: a shell variable named `path` replaces `PATH`,
+  and the next command was `command not found: head`.
