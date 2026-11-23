@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>slidediff: v1.pdf vs v2.pdf</title>
+<style>
+body { font-family: sans-serif; max-width: 60em; margin: 2em auto; padding: 0 1em; line-height: 1.5; color: #222; }
+h1 { font-size: 1.4em; }
+section { border-top: 1px solid #ccc; padding: 0.5em 0 1em; }
+del { background: #fdd; color: #900; }
+ins { background: #dfd; color: #060; text-decoration: none; }
+.text { background: #f7f7f7; padding: 0.5em; }
+.images { display: flex; gap: 1em; }
+.images figure { flex: 1; margin: 0; }
+.images img { border: 1px solid #999; width: 100%; }
+</style>
+</head>
+<body>
+<h1>slidediff: <code>v1.pdf</code> &rarr; <code>v2.pdf</code></h1>
+<h2>Summary</h2>
+<ul>
+<li>the text differs on 4 pages (2, 3, 4, 5), which usually means text was pushed from one page to the next. Read as one piece of text, the changes are:</li>
+<li>  - added &quot;Before you start, draw a tree with the m...&quot;</li>
+<li>  - &quot;370.&quot; -&gt; &quot;380.&quot;</li>
+</ul>
+<h2>Details</h2>
+<section>
+<h3>The whole text, read as one piece</h3>
+<p class="text">Probability and Statistics: Exercise sheet 3 Bocconi University, Prof. A. Rossi. Hand [...] are defective. An item is picked at random from the daily output. <ins>Before you start, draw a tree with the machines on the first level and the quality (defective or fine) on the second level, and write the probabilities on the branches. Most mistakes in this exercise come from skipping the tree and mixing up P(defective | machine 2) with P(machine 2 | defective). Those two numbers are different and the exercise is precisely about moving from one to the other.</ins> (a) What is the probability that the item is defective? (b) Given [...] theorem to approximate the probability that the total is between 330 and <del>370.</del> <ins>380.</ins> Remember to state the mean and the variance of a single roll [...] answer is not graded, but it helps us plan the revision session.</p>
+</section>
+</body>
+</html>

@@ -1,0 +1,37 @@
+[
+ {
+  "old": 29,
+  "new": 3,
+  "labels": [
+   "moved"
+  ]
+ },
+ {
+  "old": 12,
+  "new": null,
+  "labels": [
+   "removed"
+  ]
+ },
+ {
+  "old": 19,
+  "new": 19,
+  "labels": [
+   "text"
+  ]
+ },
+ {
+  "old": 24,
+  "new": 24,
+  "labels": [
+   "text"
+  ]
+ },
+ {
+  "old": 26,
+  "new": null,
+  "labels": [
+   "removed"
+  ]
+ }
+]

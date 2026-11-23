@@ -1,0 +1,222 @@
+[
+ {
+  "old": 1,
+  "new": 1,
+  "labels": [
+   "text"
+  ]
+ },
+ {
+  "old": 4,
+  "new": 4,
+  "labels": [
+   "text"
+  ]
+ },
+ {
+  "old": 11,
+  "new": null,
+  "labels": [
+   "removed"
+  ]
+ },
+ {
+  "old": null,
+  "new": 11,
+  "labels": [
+   "inserted"
+  ]
+ },
+ {
+  "old": 12,
+  "new": 12,
+  "labels": [
+   "margin"
+  ]
+ },
+ {
+  "old": 13,
+  "new": 13,
+  "labels": [
+   "margin"
+  ]
+ },
+ {
+  "old": 14,
+  "new": 14,
+  "labels": [
+   "margin"
+  ]
+ },
+ {
+  "old": 15,
+  "new": 15,
+  "labels": [
+   "margin"
+  ]
+ },
+ {
+  "old": null,
+  "new": 16,
+  "labels": [
+   "inserted"
+  ]
+ },
+ {
+  "old": 16,
+  "new": 17,
+  "labels": [
+   "text",
+   "margin"
+  ]
+ },
+ {
+  "old": 17,
+  "new": 18,
+  "labels": [
+   "margin"
+  ]
+ },
+ {
+  "old": 18,
+  "new": null,
+  "labels": [
+   "removed"
+  ]
+ },
+ {
+  "old": null,
+  "new": 19,
+  "labels": [
+   "inserted"
+  ]
+ },
+ {
+  "old": 19,
+  "new": 20,
+  "labels": [
+   "margin"
+  ]
+ },
+ {
+  "old": 20,
+  "new": 21,
+  "labels": [
+   "margin"
+  ]
+ },
+ {
+  "old": 21,
+  "new": 22,
+  "labels": [
+   "margin"
+  ]
+ },
+ {
+  "old": 22,
+  "new": 23,
+  "labels": [
+   "margin"
+  ]
+ },
+ {
+  "old": 23,
+  "new": 24,
+  "labels": [
+   "margin"
+  ]
+ },
+ {
+  "old": 24,
+  "new": 25,
+  "labels": [
+   "margin"
+  ]
+ },
+ {
+  "old": 25,
+  "new": 26,
+  "labels": [
+   "text",
+   "margin"
+  ]
+ },
+ {
+  "old": 26,
+  "new": 27,
+  "labels": [
+   "visual",
+   "margin"
+  ]
+ },
+ {
+  "old": 27,
+  "new": 28,
+  "labels": [
+   "margin"
+  ]
+ },
+ {
+  "old": 28,
+  "new": 29,
+  "labels": [
+   "margin"
+  ]
+ },
+ {
+  "old": 29,
+  "new": 30,
+  "labels": [
+   "margin"
+  ]
+ },
+ {
+  "old": 30,
+  "new": 31,
+  "labels": [
+   "margin"
+  ]
+ },
+ {
+  "old": 31,
+  "new": 32,
+  "labels": [
+   "margin"
+  ]
+ },
+ {
+  "old": 32,
+  "new": 33,
+  "labels": [
+   "margin"
+  ]
+ },
+ {
+  "old": 33,
+  "new": 34,
+  "labels": [
+   "margin"
+  ]
+ },
+ {
+  "old": 34,
+  "new": 35,
+  "labels": [
+   "margin"
+  ]
+ },
+ {
+  "old": 35,
+  "new": 36,
+  "labels": [
+   "margin"
+  ]
+ },
+ {
+  "old": 36,
+  "new": null,
+  "labels": [
+   "removed"
+  ]
+ }
+]

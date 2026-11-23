@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Exercise sheet 3</title>
+<style>
+@page { size: A4; margin: 2.5cm 2.5cm; }
+body { font-family: "Times New Roman", serif; font-size: 15pt; line-height: 1.65; }
+h1 { font-size: 20pt; margin: 0 0 4pt 0; }
+h2 { font-size: 14pt; margin: 18pt 0 6pt 0; }
+p { margin: 0 0 8pt 0; text-align: justify; }
+.meta { color: #555; margin-bottom: 14pt; }
+</style></head><body>
+<h1>Probability and Statistics: Exercise sheet 3</h1>
+<div class="meta">Bocconi University, Prof. A. Rossi. Hand in by Friday. Show your reasoning; a bare number earns no points.</div>
+<h2>Exercise 1: Sample spaces</h2>
+<p>A fair coin is tossed three times. Write down the sample space and list the outcomes that make up the event A: &ldquo;at least two heads&rdquo;. Compute P(A).</p>
+<p>A card is drawn from a standard deck of 52 cards. Let B be the event &ldquo;the card is a heart&rdquo; and C the event &ldquo;the card is a face card&rdquo; (jack, queen or king). Compute P(B), P(C), P(B &cap; C) and P(B &cup; C). Are B and C independent? Justify your answer using the definition and not by intuition.</p>
+<p>Two dice are rolled. What is the probability that the sum is at least 10? What is the probability that the sum is at least 10 given that the first die shows a 5? Explain in one sentence why the second answer is larger.</p>
+<p>A committee of 3 people is chosen at random from 5 women and 4 men. What is the probability that the committee contains at least one man? Solve it twice: once by counting the favourable committees directly and once with the complement rule, and check that the two answers agree.</p>
+<h2>Exercise 2: Conditional probability</h2>
+<p>A factory has two machines. Machine 1 produces 60% of the items and 3% of its items are defective. Machine 2 produces the remaining 40% and 5% of its items are defective. An item is picked at random from the daily output.</p>
+<p>Before you start, draw a tree with the machines on the first level and the quality (defective or fine) on the second level, and write the probabilities on the branches. Most mistakes in this exercise come from skipping the tree and mixing up P(defective | machine 2) with P(machine 2 | defective). Those two numbers are different and the exercise is precisely about moving from one to the other.</p>
+<p>(a) What is the probability that the item is defective? (b) Given that the item is defective, what is the probability that it came from machine 2? State clearly which theorems you use.</p>
+<p>An urn contains 4 red and 6 blue balls. Two balls are drawn one after the other without replacement. Compute the probability that the second ball is red, and the probability that the first ball was red given that the second one is red. Compare with the same questions when the draws are made with replacement and comment on the difference.</p>
+<p>Show that if A and B are independent then so are A and the complement of B. Hint: write P(A) as P(A &cap; B) plus P(A &cap; B<sup>c</sup>) and use independence of A and B.</p>
+<h2>Exercise 3: Discrete random variables</h2>
+<p>Let X be the number of heads in four tosses of a fair coin. Write down the probability mass function of X, and compute E[X] and Var(X) directly from the definition. Check your answers against the formulas for the binomial distribution.</p>
+<p>A call centre receives on average 3 calls per minute. Assuming the number of calls in a minute follows a Poisson distribution, compute the probability of receiving no calls in a given minute, exactly 3 calls, and more than 5 calls. Use a calculator or software and report four decimals.</p>
+<p>A lottery ticket costs 2 euro. With probability 0.001 it wins 1000 euro, with probability 0.01 it wins 50 euro and otherwise it wins nothing. Compute the expected net gain per ticket and its standard deviation. Would you play? Discuss in two or three sentences, mentioning why the expected value alone does not settle the question.</p>
+<p>Let X take the values 0, 1, 2 with probabilities 0.2, 0.5 and 0.3. Compute E[X], E[X<sup>2</sup>] and Var(X). Then compute the expectation and the variance of Y = 3X &minus; 2 and explain which of the two properties (linearity of expectation, scaling of variance) you are using at each step.</p>
+<h2>Exercise 4: Continuous random variables</h2>
+<p>The density of X is f(x) = c x for 0 &le; x &le; 2 and zero elsewhere. Find the constant c, the cumulative distribution function F(x), the expectation E[X] and the probability P(X &gt; 1.5).</p>
+<p>The waiting time T in minutes at a bus stop is exponential with rate 0.2. Compute the probability of waiting more than 10 minutes. Given that you have already waited 10 minutes, what is the probability of waiting at least 5 more? Relate your two answers to the memoryless property.</p>
+<p>Heights of adult women in a population are normally distributed with mean 165 cm and standard deviation 7 cm. What proportion of women are taller than 175 cm? What height is exceeded by only 10% of women? Show the standardisation step explicitly and state which table values you use.</p>
+<p>Let U be uniform on the interval from 0 to 1 and let Y = &minus;ln(U). Show that Y has an exponential distribution with rate 1. Hint: compute P(Y &gt; y) for y &ge; 0 and compare with the survival function of the exponential distribution.</p>
+<h2>Exercise 5: Limit theorems</h2>
+<p>A fair die is rolled 100 times. Use the central limit theorem to approximate the probability that the total is between 330 and 380. Remember to state the mean and the variance of a single roll and of the sum before standardising.</p>
+<p>A polling company asks 400 randomly chosen voters whether they support a proposal. Suppose the true proportion of supporters is 0.45. Approximate the probability that the sample proportion exceeds 0.50. Then say how many voters would have to be interviewed to make this probability smaller than 1%, and comment on whether this is practical.</p>
+<p>Explain in your own words the difference between the law of large numbers and the central limit theorem. Which of the two tells us about the typical size of the fluctuation of a sample mean around the true mean? Use at most five sentences and avoid formulas.</p>
+<p>A system has 50 independent components, each working with probability 0.9. The system works if at least 43 components work. Compute the probability exactly with the binomial distribution and compare with the normal approximation, with and without continuity correction. Which one is closer to the exact value?</p>
+<h2>Exercise 6: Estimation preview</h2>
+<p>A sample of 25 observations from a normal population with known standard deviation 4 has sample mean 10.4. Construct a 95% confidence interval for the population mean and interpret it carefully: what is random and what is not?</p>
+<p>Let X<sub>1</sub>, &hellip;, X<sub>n</sub> be independent with mean &mu; and variance &sigma;<sup>2</sup>. Show that the sample mean is an unbiased estimator of &mu; and compute its variance. What happens to this variance as n grows, and how does this connect to the law of large numbers?</p>
+<p>A student claims that the sample variance with divisor n is also unbiased. Is she right? Compute the expectation of the estimator with divisor n and propose a correction. You may use the fact that the sum of squared deviations from the sample mean equals the sum of squared deviations from &mu; minus n times the squared deviation of the sample mean from &mu;.</p>
+<p>Write a short paragraph (about five lines) summarising what you found hardest in this sheet and which lecture slides you would like us to revisit. Your answer is not graded, but it helps us plan the revision session.</p>
+</body></html>

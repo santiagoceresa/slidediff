@@ -1,0 +1,38 @@
+[
+ {
+  "old": null,
+  "new": 1,
+  "labels": [
+   "inserted"
+  ]
+ },
+ {
+  "old": 5,
+  "new": 6,
+  "labels": [
+   "visual"
+  ]
+ },
+ {
+  "old": 11,
+  "new": null,
+  "labels": [
+   "removed"
+  ]
+ },
+ {
+  "old": 15,
+  "new": 15,
+  "labels": [
+   "text",
+   "visual"
+  ]
+ },
+ {
+  "old": null,
+  "new": 21,
+  "labels": [
+   "inserted"
+  ]
+ }
+]
