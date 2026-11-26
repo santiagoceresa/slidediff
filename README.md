@@ -40,7 +40,7 @@ Open `report.html` in a browser. Ready-made reports for the samples are in `exam
     docs/evaluation-output.txt   last output of tools/evaluate.py
     docs/real-pairs.md      results on eight real revisions from a public course repository
     slidediff-presentation.pptx           talk slides, editable (9 slides + 2 backup)
-    slidediff-presentation-drawing.pptx   the same talk as a set of drawing sheets; also as .pdf, and
+    slidediff-presentation-portfolio.pptx the same talk in a monochrome style; also as .pdf, and
                                           .html is its source (slides are pictures in the .pptx)
 
 ## Check it
