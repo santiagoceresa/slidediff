@@ -137,8 +137,9 @@ def pair_rewritten(pairs, old_pages, new_pages):
     A slide that was rewritten heavily shares too few words with its old version to
     be matched by similarity alone. But if exactly one page disappeared and exactly
     one appeared at the same spot, between pages that did match (or at either end
-    of the document), position is extra evidence, and a much lower similarity (REWRITTEN_CUT) is enough. Below it the
-    two pages have nearly nothing in common: one slide was replaced by another.
+    of the document), position is extra evidence, and a much lower similarity
+    (REWRITTEN_CUT) is enough. Below it the two pages have nearly nothing in common:
+    one slide was replaced by another.
     """
     def is_gap(pair):
         return pair is not None and (pair.old is None or pair.new is None)
