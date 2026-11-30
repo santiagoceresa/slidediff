@@ -41,8 +41,10 @@ Open `report.html` in a browser. Ready-made reports for the samples are in `exam
     docs/real-pairs.md      results on eight real revisions from a public course repository
     demo.sh                 live demo: compare a sample pair, or edit a deck at random and find the edits
     docs/walkthrough.md     every file and function: what it does and why
+    docs/diagrams/          architecture and alignment flowcharts, UML class, sequence and activity
+                            diagrams as SVG; make_diagrams.py redraws them
     slidediff-presentation.pptx           short talk, editable (9 slides + 2 backup)
-    slidediff-presentation-portfolio.pptx the full talk (13 slides + 6 backup); also as .pdf, and
+    slidediff-presentation-portfolio.pptx the full talk (14 slides + 6 backup); also as .pdf, and
                                           .html is its source (slides are pictures in the .pptx)
 
 ## Check it

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1848 800" width="1848" height="800" font-family='"Portfolio Inter", Inter, "Helvetica Neue", Arial, sans-serif'>
+<defs><marker id="solid" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000000"/></marker><marker id="open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#000000" stroke-width="1.5"/></marker></defs>
+<rect x="80" y="0" width="140" height="52" rx="26.0" fill="#f8f8f8" stroke="#000000" stroke-width="1.5"/>
+<text x="150.0" y="26.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">Start</text>
+<rect x="20" y="96" width="260" height="64" rx="0" fill="#f8f8f8" stroke="#000000" stroke-width="1.5"/>
+<text x="150.0" y="128.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">Receive PagePair</text>
+<polygon points="150.0,210 290,285.0 150.0,360 10,285.0" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="150.0" y="285.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">Old page exists?</text>
+<polygon points="565.0,210 710,285.0 565.0,360 420,285.0" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="565.0" y="285.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">New page exists?</text>
+<rect x="1010" y="250" width="420" height="70" rx="0" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<text x="1220.0" y="285.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#ffffff">Compare matched pages</text>
+<polyline points="150.0,52 150.0,96" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<polyline points="150.0,160 150.0,210" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<polyline points="290,285.0 420,285.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<rect x="328.52" y="270" width="52.96" height="30" fill="#ffffff"/>
+<text x="355" y="285.0" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="500" fill="#000000">Yes</text>
+<polyline points="710,285.0 1010,285.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<rect x="833.52" y="270" width="52.96" height="30" fill="#ffffff"/>
+<text x="860" y="285.0" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="500" fill="#000000">Yes</text>
+<rect x="725" y="390" width="310" height="64" rx="0" fill="#f8f8f8" stroke="#000000" stroke-width="1.5"/>
+<text x="880.0" y="422.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">Compare ordered words</text>
+<rect x="725" y="500" width="310" height="64" rx="0" fill="#f8f8f8" stroke="#000000" stroke-width="1.5"/>
+<text x="880.0" y="532.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">Set text_changed</text>
+<polyline points="880.0,355 880.0,390" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<polyline points="880.0,454 880.0,500" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<rect x="1065" y="390" width="310" height="64" rx="0" fill="#f8f8f8" stroke="#000000" stroke-width="1.5"/>
+<text x="1220.0" y="422.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">Compare header and footer</text>
+<rect x="1065" y="500" width="310" height="64" rx="0" fill="#f8f8f8" stroke="#000000" stroke-width="1.5"/>
+<text x="1220.0" y="532.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">Set margin_changed</text>
+<polyline points="1220.0,355 1220.0,390" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<polyline points="1220.0,454 1220.0,500" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<rect x="1405" y="390" width="310" height="64" rx="0" fill="#f8f8f8" stroke="#000000" stroke-width="1.5"/>
+<text x="1560.0" y="422.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">Compare RGB pixels</text>
+<rect x="1405" y="500" width="310" height="64" rx="0" fill="#f8f8f8" stroke="#000000" stroke-width="1.5"/>
+<text x="1560.0" y="532.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">Set looks_different</text>
+<polyline points="1560.0,355 1560.0,390" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<polyline points="1560.0,454 1560.0,500" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<polyline points="880,355 1560,355" fill="none" stroke="#000000" stroke-width="1.5"/>
+<polyline points="1220,320 1220,355" fill="none" stroke="#000000" stroke-width="1.5"/>
+<rect x="1070" y="620" width="300" height="64" rx="0" fill="#f8f8f8" stroke="#000000" stroke-width="1.5"/>
+<text x="1220.0" y="652.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">Combine flags</text>
+<polyline points="880,564 880,592 1560,592 1560,564" fill="none" stroke="#000000" stroke-width="1.5"/>
+<polyline points="1220.0,564 1220.0,620" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<rect x="960" y="726" width="520" height="70" rx="0" fill="#f8f8f8" stroke="#000000" stroke-width="1.5"/>
+<text x="1220.0" y="761.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">Change labels: visual only if text is unchanged</text>
+<polyline points="1220.0,684 1220.0,726" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<rect x="40" y="560" width="220" height="64" rx="0" fill="#f8f8f8" stroke="#000000" stroke-width="1.5"/>
+<text x="150.0" y="592.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">Inserted</text>
+<rect x="455" y="560" width="220" height="64" rx="0" fill="#f8f8f8" stroke="#000000" stroke-width="1.5"/>
+<text x="565.0" y="592.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">Removed</text>
+<polyline points="150.0,360 150.0,560" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<rect x="129.68" y="445" width="40.64" height="30" fill="#ffffff"/>
+<text x="150" y="460.0" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="500" fill="#000000">No</text>
+<polyline points="565.0,360 565.0,560" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<rect x="544.68" y="445" width="40.64" height="30" fill="#ffffff"/>
+<text x="565" y="460.0" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="500" fill="#000000">No</text>
+<rect x="290" y="735" width="140" height="52" rx="26.0" fill="#f8f8f8" stroke="#000000" stroke-width="1.5"/>
+<text x="360.0" y="761.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">End</text>
+<polyline points="150.0,624 150,761 290,761.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<polyline points="565.0,624 565,761 430,761.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<polyline points="960,761.0 720,761 720,700 360,700 360.0,735" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+</svg>

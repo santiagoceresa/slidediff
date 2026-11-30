@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1848 400" width="1848" height="400" font-family='"Portfolio Inter", Inter, "Helvetica Neue", Arial, sans-serif'>
+<defs><marker id="solid" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000000"/></marker><marker id="open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#000000" stroke-width="1.5"/></marker></defs>
+<rect x="0" y="96" width="150" height="56" rx="0" fill="#f8f8f8" stroke="#000000" stroke-width="1.5"/>
+<text x="75.0" y="124.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">old.pdf</text>
+<rect x="0" y="208" width="150" height="56" rx="0" fill="#f8f8f8" stroke="#000000" stroke-width="1.5"/>
+<text x="75.0" y="236.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">new.pdf</text>
+<rect x="206" y="110" width="236" height="140" rx="0" fill="#f8f8f8" stroke="#000000" stroke-width="1.5"/>
+<text x="324.0" y="152.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#000000">extract.py</text>
+<text x="324.0" y="180.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">text lines and a</text>
+<text x="324.0" y="208.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">picture of each page</text>
+<rect x="488" y="110" width="236" height="140" rx="0" fill="#f8f8f8" stroke="#000000" stroke-width="1.5"/>
+<text x="606.0" y="152.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#000000">clean.py</text>
+<text x="606.0" y="180.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">header and footer</text>
+<text x="606.0" y="208.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">set aside</text>
+<rect x="770" y="110" width="236" height="140" rx="0" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<text x="888.0" y="152.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#ffffff">align.py</text>
+<text x="888.0" y="180.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#ffffff">which old page is</text>
+<text x="888.0" y="208.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#ffffff">which new page</text>
+<rect x="1052" y="110" width="236" height="140" rx="0" fill="#f8f8f8" stroke="#000000" stroke-width="1.5"/>
+<text x="1170.0" y="152.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#000000">classify.py</text>
+<text x="1170.0" y="180.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">what changed</text>
+<text x="1170.0" y="208.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">in each pair</text>
+<rect x="1334" y="110" width="236" height="140" rx="0" fill="#f8f8f8" stroke="#000000" stroke-width="1.5"/>
+<text x="1452.0" y="152.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#000000">report.py</text>
+<text x="1452.0" y="180.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">summary</text>
+<text x="1452.0" y="208.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">and details</text>
+<polyline points="150,124.0 178,124 178,160 206,160" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<polyline points="150,236.0 178,236 178,200 206,200" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<polyline points="442,180.0 488,180.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<polyline points="724,180.0 770,180.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<polyline points="1006,180.0 1052,180.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<polyline points="1288,180.0 1334,180.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<rect x="1648" y="152" width="200" height="56" rx="0" fill="#f8f8f8" stroke="#000000" stroke-width="1.5"/>
+<text x="1748.0" y="180.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">report.html</text>
+<polyline points="1570,180.0 1648,180.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+<rect x="1648" y="316" width="200" height="56" rx="0" fill="#f8f8f8" stroke="#000000" stroke-width="1.5"/>
+<text x="1748.0" y="344.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="500" fill="#000000">JSON (--json)</text>
+<polyline points="1170.0,250 1170.0,344 1648,344.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#solid)"/>
+</svg>
