@@ -23,7 +23,7 @@ and what was done. Nothing here is hypothetical.
   Even "variance" -> "Variance" changed 211 px (0.93%), because the wider capital
   letter shifts the rest of the line. Adding a final period changed 1 px. At 24 pt
   the same two edits changed 775 px (3.4%) and 924 px (4.05%).
-- What we did: kept PLAN.md's rule that the three flags are set independently and
+- What we did: kept our design rule that the three flags are set independently and
   changed the test expectation to `["text", "visual"]`. Consequence: no choice of
   the tolerance/threshold can separate "text changed" from "figure changed" on a
   page whose text changed, so hand-written `expected.json` files must either list
@@ -38,7 +38,7 @@ and what was done. Nothing here is hypothetical.
   exactly, so the match score 0.5 - 0.5 = 0 is not > 0. The report said
   "page 2 removed" and "1 page inserted after old page 2" instead of
   "page 2: text changed".
-- What we did: nothing; this is PLAN.md's rule (a match must score > 0). Slides with
+- What we did: nothing; this is our design rule (a match must score > 0). Slides with
   only a title and a few words are where this happens.
 
 ## Summary merged two removals that were not neighbours
@@ -70,7 +70,7 @@ and what was done. Nothing here is hypothetical.
   reworded) has similarity 0.281.
 - What happened: both came out as one removed plus one inserted page, while
   `expected.json` says `text` (and `visual`) on the same page number.
-- What we did: nothing in code yet; this is the SIMILARITY_CUT rule from PLAN.md
+- What we did: nothing in code yet; this is the SIMILARITY_CUT rule from our design
   working as specified. It is the evaluation's job to show how often this happens.
 
 ## Two old pages with identical text: the tie-break picks the first
